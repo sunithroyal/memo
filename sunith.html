@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-image: url('img_girl.jpg');
+        }
+    </style>
+</head>
+<body>
+    <form action="submit" method="post">
+
+        <div>
+        <label for="name">Name:</label>
+        <input type="text" id="name" >
+        </div><br>
+
+        <div>
+        <label for="email">Email:</label>
+        <input type="email" id="email" >
+        </div><br>
+
+        <div>
+        <label for="password">Password:</label>
+        <input type="password" id="password" >
+        </div><br>
+
+        <div>
+        <label for="date of birth">Date Of Birth:</label>
+        <input type="dob" id="dob" >
+        </div><br>
+        <div>
+            <label for="gender">Gender:</label><br>
+            <input type="radio" name="gender" value="Male" >Male
+            <input type="radio" name="gender" value="Female">Female
+        </div><br>
+        <div>
+            <label for="hobbies">Hobbies:</label>
+            <input type="checkbox" name="hobbies" value="cricket">cricket
+            <input type="checkbox" name="hobbies" value="music">Music
+            <input type="checkbox" name="hobbies" value="reading">Reading
+        </div><br>
+        <div>
+            <label for="choose for city">Choose For City:</label>
+            <select name="city" id="city">
+                <option value="delhi">Delhi</option>
+                <option value="markapur">Markapur</option>
+                <option value="hyderabad">Hyderabad</option>
+                <option value="ongole">Ongole</option>
+            </select>
+        </div><br>
+        <div>
+            <label for="message">Message:</label><br>
+            <textarea name="message" id="message" rows="5" cols="20"></textarea><br>
+
+        </div><br>
+        <button >submit</button>
+        <button>Reset</button>
+        <button>Click Me</button> 
+    </form>
+
+    <h2>
+        Image Example:
+    </h2>
+    <img src="https://en.wikipedia.org/wiki/Image" alt="wikipedia" style="width: 200px; height: 500px;"><br>
+    <img src="programming.gif" alt="Computer man" style="width:48px;height:48px;">
+
+
+
+    
+</body>
+</html>
